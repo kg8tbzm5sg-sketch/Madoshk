@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>любишь?</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #ffe6ee;
+      margin-top: 100px;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 10px 20px;
+      margin: 10px;
+      cursor: pointer;
+    }
+
+    #no {
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>любишь меня? 💖</h1>
+
+  <button onclick="alert('Yay! ❤️')">Yes</button>
+  <button id="no" onmouseover="move()">No</button>
+
+  <script>
+    function move() {
+      const btn = document.getElementById("no");
+      btn.style.left = Math.random() * 80 + "vw";
+      btn.style.top = Math.random() * 80 + "vh";
+    }
+  </script>
+
+</body>
+</html>
